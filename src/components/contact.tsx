@@ -1,6 +1,7 @@
 import { motion } from "framer-motion";
 import ParticlesBackground from "./anim/startAnim";
 import ContactForm from "./forms/contactForm";
+import astro from "../assets/floating-astro.png";
 
 const ContactComponent = () => {
 	return (
@@ -40,7 +41,7 @@ const ContactComponent = () => {
 				>
 					<img
 						className="w-72 md:w-140"
-						src="../src/assets/floating-astro.png"
+						src={astro}
 						width={560}
 						height={560}
 						alt="astronaut"
